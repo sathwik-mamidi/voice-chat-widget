@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voice Chat Widget</title>
+    <link rel="icon" href="/icons/human.png" />
+    <link rel="stylesheet" href="/widget.css" />
+  </head>
+  <body>
+    <main class="demo-page" aria-labelledby="page-title">
+      <p class="eyebrow">Embeddable assistant</p>
+      <h1 id="page-title">Voice Chat Widget</h1>
+      <p>A compact text and voice support widget with an Express API backend.</p>
+    </main>
+
+    <section id="chat-widget" class="chat-widget" aria-label="Voice chat widget" data-api-base="">
+      <button id="chat-header" class="chat-header" type="button" aria-expanded="false" aria-controls="messages">
+        <span class="agent-avatar" aria-hidden="true"><img src="/icons/human.png" alt="" /></span>
+        <span>
+          <span class="chat-title">Chat with us</span>
+          <span class="chat-subtitle">Text or voice</span>
+        </span>
+      </button>
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <div class="composer">
+        <input id="chat-input" type="text" placeholder="Type a message..." autocomplete="off" maxlength="4000" />
+        <button id="send-button" class="icon-button" type="button" aria-label="Send message">
+          <img src="/icons/send.png" alt="" aria-hidden="true" />
+        </button>
+        <button id="voice-button" class="icon-button" type="button" aria-label="Start voice recording">
+          <img src="/icons/record.png" alt="" aria-hidden="true" />
+        </button>
+      </div>
+    </section>
+    <div id="status" class="status" role="status"></div>
+
+    <script src="/widget.js"></script>
+  </body>
+</html>
